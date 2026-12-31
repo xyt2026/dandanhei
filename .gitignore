@@ -6,6 +6,3 @@ egg_state.json
 Codex状态.json
 data/*.txt
 !data/.gitkeep
-assets/frames/base/
-assets/frames/hat/
-assets/frames/rabbit/
